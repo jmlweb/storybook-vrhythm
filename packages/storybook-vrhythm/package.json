@@ -89,13 +89,13 @@
   },
   "devDependencies": {
     "@arethetypeswrong/cli": "0.18.5",
-    "@types/node": "^22.20.5",
-    "@vitest/coverage-v8": "^5.1.1",
+    "@types/node": "^22.20.7",
+    "@vitest/coverage-v8": "^5.1.2",
     "jsdom": "^31.0.1",
     "publint": "0.3.25",
-    "storybook": ">=11.0.0-0 <12.0.0-0",
-    "tsdown": "^0.23.7",
+    "storybook": "^11.0.2",
+    "tsdown": "^0.23.8",
     "typescript": "^7.0.2",
-    "vitest": "^5.1.1"
+    "vitest": "^5.1.2"
   }
 }

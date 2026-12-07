@@ -5,12 +5,12 @@ allowBuilds:
   esbuild: true
 engineStrict: true
 minimumReleaseAgeExclude:
-  - "@turbo/darwin-64@2.11.13"
-  - "@turbo/darwin-arm64@2.11.13"
-  - "@turbo/linux-64@2.11.13"
-  - "@turbo/linux-arm64@2.11.13"
-  - "@turbo/windows-64@2.11.13"
-  - "@turbo/windows-arm64@2.11.13"
+  - "@turbo/darwin-64@2.11.13 || 2.11.14"
+  - "@turbo/darwin-arm64@2.11.13 || 2.11.14"
+  - "@turbo/linux-64@2.11.13 || 2.11.14"
+  - "@turbo/linux-arm64@2.11.13 || 2.11.14"
+  - "@turbo/windows-64@2.11.13 || 2.11.14"
+  - "@turbo/windows-arm64@2.11.13 || 2.11.14"
   - "@vitest/browser-playwright@5.1.1"
   - "@vitest/browser@5.1.1"
   - "@vitest/coverage-v8@5.1.1"
@@ -19,7 +19,7 @@ minimumReleaseAgeExclude:
   - "@vitest/spy@5.1.1"
   - "@vitest/ui@5.1.1"
   - "@vitest/utils@5.1.1"
-  - turbo@2.11.13
+  - turbo@2.11.13 || 2.11.14
   - vitest@5.1.1
 overrides:
   # Storybook 11 beta pulls glob 13 through this plugin (GHSA-3g3m-2fjr-6pw4, GHSA-g3hv-75wg-m249).
