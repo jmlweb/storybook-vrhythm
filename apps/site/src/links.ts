@@ -12,4 +12,4 @@ export const Links = {
   LICENSE: `${REPO}/blob/main/LICENSE`,
 } as const;
 
-export const INSTALL_COMMAND = 'npx storybook add storybook-vrhythm@next';
+export const INSTALL_COMMAND = 'npx storybook add storybook-vrhythm';

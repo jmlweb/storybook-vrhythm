@@ -24,10 +24,8 @@ Measures your stories against a baseline grid and draws that grid on top of them
 Requires Node.js 22.12+ and Storybook 10 or 11. CI runs unit and browser tests against both.
 
 ```bash
-npx storybook add storybook-vrhythm@next
+npx storybook add storybook-vrhythm
 ```
-
-> **Install the `next` tag on Storybook 10 or 11.** The `latest` tag is 0.x: it supports Storybook 10 only and has no audit, so `storybook-vrhythm/audit` will not resolve. `next` moves to `latest` as `1.0.0` when Storybook 11 is released.
 
 That installs and registers the addon. A baseline grid now shows on every story, toggleable from the toolbar.
 
@@ -44,7 +42,7 @@ export default definePreview({
 });
 ```
 
-Otherwise, run `pnpm add -D storybook-vrhythm@next` and add `'storybook-vrhythm'` to `addons` in `.storybook/main.ts`. HTML projects need this path: `@storybook/html` 11.0.0-beta.0 does not export `definePreview`.
+Otherwise, run `pnpm add -D storybook-vrhythm` and add `'storybook-vrhythm'` to `addons` in `.storybook/main.ts`. HTML projects need this path: `@storybook/html` 11.0.7 does not export `definePreview`.
 
 ## Use it with a coding agent
 
@@ -58,7 +56,7 @@ Copy this into your agent:
 Put <Component> on a <8px> baseline grid with storybook-vrhythm.
 
 1. Read https://raw.githubusercontent.com/jmlweb/storybook-vrhythm/main/packages/storybook-vrhythm/llms.txt, or node_modules/storybook-vrhythm/llms.txt if it is installed.
-2. Install it with `npx storybook add storybook-vrhythm@next` and set `vrhythm: { lineHeight: '<8px>', audit: 'error' }` in the story's parameters.
+2. Install it with `npx storybook add storybook-vrhythm` and set `vrhythm: { lineHeight: '<8px>', audit: 'error' }` in the story's parameters.
 3. Run that story's tests in a real browser.
 4. Fix violations from the top: move each reported edge by -delta pixels, rerun after every change, and repeat until it passes.
 5. Add data-vrhythm-ignore only to elements that are off-grid on purpose, and say why. Do not raise tolerance, lower lineHeight or remove the audit to get a pass.
@@ -78,7 +76,7 @@ After the [quick start](#quick-start), add story tests if you have none:
 npx storybook add @storybook/addon-vitest
 ```
 
-The `audit` parameter needs `1.0.0-next.3` or later. Older versions ignore it, so nothing fails.
+The `audit` parameter needs `1.0.0` or later. Older versions ignore it, so nothing fails.
 
 Audit every story from `.storybook/preview.ts`, with no `play` functions to write:
 

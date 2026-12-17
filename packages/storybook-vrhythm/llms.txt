@@ -6,7 +6,7 @@
 
 Do not judge a screenshot of the overlay. Use the audit's numbers.
 
-1. Install: `npx storybook add storybook-vrhythm@next`. Always use `@next`, also on Storybook 10: `latest` is 0.x and has no audit. Confirm that `node_modules/storybook-vrhythm/package.json` says `1.0.0-next.3` or later: older versions ignore the `audit` parameter, so a pass proves nothing.
+1. Install: `npx storybook add storybook-vrhythm`. Versions 0.x have no audit. Confirm that `node_modules/storybook-vrhythm/package.json` says `1.0.0` or later: older versions ignore the `audit` parameter, so a pass proves nothing.
 2. Make sure the project runs story tests in a real browser: `@storybook/addon-vitest` with Playwright. Install it with `npx storybook add @storybook/addon-vitest` if missing. jsdom has no layout.
 3. Set the grid and turn on the audit, inside the default-exported object of `.storybook/preview.ts`, or in one component's `parameters`:
 
@@ -39,10 +39,10 @@ Supported frameworks: React, Vue, Angular, Svelte, Web Components, HTML.
 ## Installation
 
 ```bash
-npx storybook add storybook-vrhythm@next
+npx storybook add storybook-vrhythm
 ```
 
-This installs the addon and registers it. By hand: `pnpm add -D storybook-vrhythm@next` and Option A below.
+This installs the addon and registers it. By hand: `pnpm add -D storybook-vrhythm` and Option A below.
 
 Requirements: Node.js 22.12+, Storybook 10 or 11. Use the `next` tag on both. The `latest` tag is 0.x: it supports Storybook 10 only and has no `storybook-vrhythm/audit`.
 
@@ -74,7 +74,7 @@ export default definePreview({
 
 This registers the same decorator and toolbar toggle, with typed `parameters.vrhythm`. No `.storybook/main.ts` entry is needed.
 
-`definePreview` must come from your framework package. `@storybook/html` and `@storybook/html-vite` 11.0.0-beta.0 don't export it, so use Option A for HTML projects.
+`definePreview` must come from your framework package. `@storybook/html` and `@storybook/html-vite` 11.0.7 don't export it, so use Option A for HTML projects.
 
 ### Option C: Manual decorator
 

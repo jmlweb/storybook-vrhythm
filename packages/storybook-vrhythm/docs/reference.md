@@ -10,7 +10,7 @@ Every option, the audit API and the error codes. For setup and the agent workflo
 
 ## Registration
 
-`npx storybook add storybook-vrhythm@next` registers the addon in `.storybook/main.ts`:
+`npx storybook add storybook-vrhythm` registers the addon in `.storybook/main.ts`:
 
 ```typescript
 const config = {
@@ -33,7 +33,7 @@ export default definePreview({
 
 - This types `parameters.vrhythm` in your stories.
 - No `.storybook/main.ts` entry is needed. Keeping one is harmless: the decorator still runs once.
-- `definePreview` must come from your framework package. `@storybook/html` and `@storybook/html-vite` 11.0.0-beta.0 don't export it, so HTML projects should use `.storybook/main.ts`.
+- `definePreview` must come from your framework package. `@storybook/html` and `@storybook/html-vite` 11.0.7 don't export it, so HTML projects should use `.storybook/main.ts`.
 
 ## Configuration
 
