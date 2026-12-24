@@ -1,7 +1,7 @@
 {
   "name": "storybook-vrhythm-monorepo",
   "private": true,
-  "packageManager": "pnpm@12.26.0",
+  "packageManager": "pnpm@12.30.1",
   "engines": {
     "node": "^22.22.2 || ^24.15.0 || >=26.0.0"
   },
@@ -17,9 +17,9 @@
     "release": "changeset publish"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.10",
+    "@biomejs/biome": "^2.6.12",
     "@changesets/changelog-github": "^2.0.1",
-    "@changesets/cli": "^3.1.0",
-    "turbo": "^2.11.14"
+    "@changesets/cli": "^3.2.0",
+    "turbo": "^2.11.17"
   }
 }

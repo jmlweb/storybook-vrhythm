@@ -88,14 +88,14 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@arethetypeswrong/cli": "0.18.5",
-    "@types/node": "^22.20.7",
+    "@arethetypeswrong/cli": "0.18.6",
+    "@types/node": "^22.20.8",
     "@vitest/coverage-v8": "^5.1.2",
-    "jsdom": "^31.0.1",
+    "jsdom": "^31.3.0",
     "publint": "0.3.25",
-    "storybook": "^11.0.7",
-    "tsdown": "^0.23.8",
-    "typescript": "^7.0.2",
+    "storybook": "^11.1.0",
+    "tsdown": "^0.23.12",
+    "typescript": "^7.1.2",
     "vitest": "^5.1.2"
   }
 }

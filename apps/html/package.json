@@ -8,15 +8,15 @@
     "typecheck": "tsc --noEmit"
   },
   "devDependencies": {
-    "@storybook/addon-vitest": "^11.0.7",
-    "@storybook/html": "^11.0.7",
-    "@storybook/html-vite": "^11.0.7",
+    "@storybook/addon-vitest": "^11.1.0",
+    "@storybook/html": "^11.1.0",
+    "@storybook/html-vite": "^11.1.0",
     "@vitest/browser": "5.1.2",
     "@vitest/browser-playwright": "5.1.2",
-    "playwright": "^1.65.2",
-    "storybook": "^11.0.7",
+    "playwright": "^1.66.1",
+    "storybook": "^11.1.0",
     "storybook-vrhythm": "workspace:*",
-    "typescript": "^7.0.2",
+    "typescript": "^7.1.2",
     "vitest": "5.1.2"
   }
 }
