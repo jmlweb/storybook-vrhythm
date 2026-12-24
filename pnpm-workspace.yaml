@@ -21,6 +21,24 @@ minimumReleaseAgeExclude:
   - "@vitest/utils@5.1.1"
   - turbo@2.11.13 || 2.11.14
   - vitest@5.1.1
+  - "@rolldown/binding-android-arm-eabi@1.6.0"
+  - "@rolldown/binding-android-arm64@1.6.0"
+  - "@rolldown/binding-darwin-arm64@1.6.0"
+  - "@rolldown/binding-darwin-x64@1.6.0"
+  - "@rolldown/binding-freebsd-x64@1.6.0"
+  - "@rolldown/binding-linux-arm-gnueabihf@1.6.0"
+  - "@rolldown/binding-linux-arm64-gnu@1.6.0"
+  - "@rolldown/binding-linux-arm64-musl@1.6.0"
+  - "@rolldown/binding-linux-ppc64-gnu@1.6.0"
+  - "@rolldown/binding-linux-s390x-gnu@1.6.0"
+  - "@rolldown/binding-linux-x64-gnu@1.6.0"
+  - "@rolldown/binding-linux-x64-musl@1.6.0"
+  - "@rolldown/binding-openharmony-arm64@1.6.0"
+  - "@rolldown/binding-wasm32-wasi@1.6.0"
+  - "@rolldown/binding-win32-arm64-msvc@1.6.0"
+  - "@rolldown/binding-win32-x64-msvc@1.6.0"
+  - rolldown@1.6.0
+  - tsdown@0.23.12
 overrides:
   # Storybook 11 pulls glob 13 through this plugin (GHSA-3g3m-2fjr-6pw4, GHSA-g3hv-75wg-m249).
   # Drop once @storybook/react-vite depends on a plugin version without glob (0.9.1 or later).
